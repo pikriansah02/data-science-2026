@@ -22,6 +22,7 @@ Melalui repository ini saya mendokumentasikan proses pembelajaran, eksplorasi da
 | 5 | Visualisasi Data | [Notebook](Pertemuan_5/Pertemuan_5.ipynb) |
 | 6 | Persiapan Data | [Notebook](Pertemuan_6/Pertemuan_6.ipynb) |
 | 7 | Pengantar Machine Learning: Regresi Dasar | [Notebook](Pertemuan_7/Pertemuan_7.ipynb) |
+| 9 | Algoritma Klasifikasi (Bagian 1) | [Notebook](Pertemuan9_Fikriansah_240401010323.ipynb) |
 
 ## Tools dan Library yang Digunakan
 
