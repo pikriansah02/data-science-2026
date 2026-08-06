@@ -1,4 +1,4 @@
-# Portofolio Data Science Pertemuan 1–7
+# Portofolio Data Science Pertemuan 1–13
 
 ## Identitas Mahasiswa
 
@@ -8,7 +8,7 @@
 - Mata Kuliah: Data Science
 
 ## Tentang Repository
-Halo, saya adalah mahasiswa Program Studi Teknik Informatika yang sedang mempelajari Data Science. Repository ini dibuat sebagai dokumentasi hasil praktikum dan hands-on selama perkuliahan Data Science Pertemuan 1 sampai Pertemuan 7.
+Halo, saya adalah mahasiswa Program Studi Teknik Informatika yang sedang mempelajari Data Science. Repository ini dibuat sebagai dokumentasi hasil praktikum dan hands-on selama perkuliahan Data Science Pertemuan 1 sampai Pertemuan 13.
 Melalui repository ini saya mendokumentasikan proses pembelajaran, eksplorasi data, penggunaan library Python, visualisasi data, serta penerapan berbagai konsep Data Science yang telah dipelajari selama perkuliahan.
 
 ## Daftar Pertemuan
@@ -36,5 +36,5 @@ Melalui repository ini saya mendokumentasikan proses pembelajaran, eksplorasi da
 - NumPy
 
 ## Kesimpulan Perjalanan Belajar
-Selama tujuh pertemuan pertama mata kuliah Data Science, saya telah mempelajari dasar-dasar pengolahan data menggunakan Python, manipulasi data dengan Pandas, perhitungan numerik menggunakan NumPy, visualisasi data menggunakan Matplotlib dan Seaborn, serta pengenalan machine learning menggunakan Scikit-learn.
+Selama 13 pertemuan pertama mata kuliah Data Science, saya telah mempelajari dasar-dasar pengolahan data menggunakan Python, manipulasi data dengan Pandas, perhitungan numerik menggunakan NumPy, visualisasi data menggunakan Matplotlib dan Seaborn, serta pengenalan machine learning menggunakan Scikit-learn.
 Melalui praktikum yang dilakukan, saya memperoleh pemahaman yang lebih baik mengenai proses analisis data mulai dari pengumpulan, pembersihan, eksplorasi, visualisasi, hingga interpretasi hasil. Repository ini menjadi dokumentasi perkembangan kemampuan saya dalam bidang Data Science.
