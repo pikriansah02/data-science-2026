@@ -23,6 +23,10 @@ Melalui repository ini saya mendokumentasikan proses pembelajaran, eksplorasi da
 | 6 | Persiapan Data | [Notebook](Pertemuan_6/Pertemuan_6.ipynb) |
 | 7 | Pengantar Machine Learning: Regresi Dasar | [Notebook](Pertemuan_7/Pertemuan_7.ipynb) |
 | 9 | Algoritma Klasifikasi (Bagian 1) | [Notebook](Pertemuan9_Fikriansah_240401010323.ipynb) |
+| 10 | Algoritma Klasifikasi (Bagian 2) | [Notebook](Pertemuan10_Fikriansah_240401010323.ipynb) |
+| 11 | Unsupervised Learning: Clustering | [Notebook](Pertemuan11_Fikriansah_240401010323.ipynb) |
+| 12 | Asosiasi Data & Sistem Rekomendasi Dasar | [Notebook](Pertemuan12_Fikriansah_240401010323.ipynb) |
+| 13 | Deep Learning dan NLP Dasar | [Notebook](Pertemuan13_Fikriansah_240401010323.ipynb) |
 
 ## Tools dan Library yang Digunakan
 
